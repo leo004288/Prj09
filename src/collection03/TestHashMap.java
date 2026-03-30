@@ -5,14 +5,15 @@ import java.util.HashMap;
 public class TestHashMap {
 
 	public static void main(String[] args) {
-		HashMap<String, Object> map = new HashMap<>();
 		
+		HashMap<String, Object> map = new HashMap<>();
 		map.put("num",1);
 		map.put("name","송중기");
 		map.put("kor",90);
 		map.put("eng",95);
 		map.put("mat",92);
 		map.put("height",178.3);
+		
 		System.out.println(map);
 		
 		

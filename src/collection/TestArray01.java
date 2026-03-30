@@ -17,7 +17,7 @@ public class TestArray01 {
 		}
 		System.out.println();
 //		-----------------------------------------
-		ArrayList<Integer> numList = new ArrayList();
+		ArrayList<Integer> numList = new ArrayList<>();
 		numList.add(10);
 		numList.add(20);
 		numList.add(30);

@@ -21,7 +21,7 @@ class student {
 
 	@Override
 	public int hashCode() {
-		return Objects.hash(id, name);
+		return Objects.hash(name);
 	}
 
 	@Override
@@ -33,8 +33,9 @@ class student {
 		if (getClass() != obj.getClass())
 			return false;
 		student other = (student) obj;
-		return id == other.id && Objects.equals(name, other.name);
+		return Objects.equals(name, other.name);
 	}
+	
 	
 } //
 
