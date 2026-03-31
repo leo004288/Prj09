@@ -49,7 +49,7 @@ public class TestSetToStudent {
 		studList.add(new student(1, "가나"));
 		studList.add(new student(2, "나나"));
 		studList.add(new student(3, "다나"));
-		studList.add(new student(4, "가나"));
+		studList.add(new student(1, "가나"));
 		
 		System.out.println(studList);
 		System.out.println(studList.size());
@@ -59,7 +59,7 @@ public class TestSetToStudent {
 		studSet.add(new student(1, "가나"));
 		studSet.add(new student(2, "나나"));
 		studSet.add(new student(3, "다나"));
-		studSet.add(new student(4, "가나"));
+		studSet.add(new student(1, "가나"));
 		System.out.println(studSet);
 		System.out.println(studSet.size());
 		System.out.println("------------------------------------------------");

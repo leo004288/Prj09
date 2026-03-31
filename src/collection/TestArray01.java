@@ -25,7 +25,7 @@ public class TestArray01 {
 		numList.add(50);
 		numList.add(60);
 		for (int i = 0; i < numList.size(); i++) {
-			System.out.print(numList.get(i) + " ");			
+			System.out.print(numList.get(i) + " ");
 		}
 		System.out.println();
 		
